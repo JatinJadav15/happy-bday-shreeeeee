@@ -1,0 +1,220 @@
+:root {
+  --crimson: #9e1127;
+  --crimson-dark: #7a0b1d;
+  --crimson-light: #b91c34;
+  --cream: #fcf7f2;
+  --cream-outer: #f5ebe4;
+  --blush: #f9e8e8;
+  --ink: #2b1d1e;
+  --muted: #7c6668;
+  --rose-pink: #f48fb1;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--cream-outer);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+.font-serif-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-handwritten {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+}
+
+.font-script {
+  font-family: 'Dancing Script', 'Great Vibes', cursive;
+}
+
+.font-note {
+  font-family: 'Caveat', cursive;
+}
+
+.font-letter {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Desktop centered card wrapper */
+.card-outer-bg {
+  min-height: 100vh;
+  width: 100%;
+  background: radial-gradient(circle at top, #fbf2ec 0%, #f3e6dd 100%);
+  display: flex;
+  justify-content: center;
+}
+
+.card-shell {
+  width: 100%;
+  max-width: 430px;
+  min-height: 100vh;
+  background-color: var(--cream);
+  box-shadow: 0 20px 60px rgba(80, 20, 30, 0.14);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Animations */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+@keyframes floatBalloon {
+  0%, 100% {
+    transform: translateY(0px) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(3deg);
+  }
+}
+
+@keyframes flicker {
+  0%, 100% {
+    transform: scaleY(1) scaleX(1) rotate(-2deg);
+    opacity: 1;
+  }
+  25% {
+    transform: scaleY(1.08) scaleX(0.95) rotate(2deg);
+    opacity: 0.94;
+  }
+  50% {
+    transform: scaleY(0.95) scaleX(1.05) rotate(-1deg);
+    opacity: 1;
+  }
+  75% {
+    transform: scaleY(1.06) scaleX(0.97) rotate(3deg);
+    opacity: 0.92;
+  }
+}
+
+@keyframes spinRecord {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes heartBeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  14% {
+    transform: scale(1.12);
+  }
+  28% {
+    transform: scale(1);
+  }
+  42% {
+    transform: scale(1.1);
+  }
+  70% {
+    transform: scale(1);
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-6px); }
+  80% { transform: translateX(6px); }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-float {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+.animate-balloon {
+  animation: floatBalloon 5s ease-in-out infinite;
+}
+
+.animate-flicker {
+  animation: flicker 0.55s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-spin-slow {
+  animation: spinRecord 6s linear infinite;
+}
+
+.animate-heartbeat {
+  animation: heartBeat 1.8s ease-in-out infinite;
+}
+
+.animate-shake {
+  animation: shake 0.4s ease-in-out;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.7s ease-out forwards;
+}
+
+/* Section spacing & dividers */
+.section-block {
+  padding: 52px 24px;
+  position: relative;
+  text-align: center;
+}
+
+.section-eyebrow {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 1.2rem;
+  color: #9c5b63;
+  margin-bottom: 4px;
+  letter-spacing: 0.02em;
+}
+
+.section-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2.05rem;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 24px;
+  line-height: 1.18;
+}
+
+.section-divider {
+  width: 36px;
+  height: 1px;
+  background: rgba(158, 17, 39, 0.25);
+  margin: 0 auto 24px;
+}
+
+.helper-caption {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 1.05rem;
+  color: #8f6e71;
+  margin-top: 14px;
+}

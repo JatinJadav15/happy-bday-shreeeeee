@@ -9,7 +9,7 @@ export const CARD_CONFIG = {
     subtitle: 'something special is waiting',
     title: 'Enter our secret code',
     unlockedText: 'Unlocked with love',
-    photo: '/photos/lock.jpg',
+    photo: 'photos/lock.jpg',
     photoCaption: 'SHREEEE ♥',
   },
 
@@ -36,11 +36,11 @@ export const CARD_CONFIG = {
     title: 'My Favourite Ones...',
     instruction: 'tap the photo stack to see the next one',
     photos: [
-      { src: '/photos/moments-1.jpg', caption: 'a blessing in human form' },
-      { src: '/photos/moments-2.jpg', caption: 'my favourite smile' },
-      { src: '/photos/moments-3.jpg', caption: "a face I'll never get tired of" },
-      { src: '/photos/moments-4.jpg', caption: 'effortlessly you' },
-      { src: '/photos/moments-5.jpg', caption: 'beautiful in every version' },
+      { src: 'photos/moments-1.jpg', caption: 'a blessing in human form' },
+      { src: 'photos/moments-2.jpg', caption: 'my favourite smile' },
+      { src: 'photos/moments-3.jpg', caption: "a face I'll never get tired of" },
+      { src: 'photos/moments-4.jpg', caption: 'effortlessly you' },
+      { src: 'photos/moments-5.jpg', caption: 'beautiful in every version' },
     ],
   },
 
@@ -63,11 +63,11 @@ export const CARD_CONFIG = {
     backTitle: 'to be confirmed...',
     backSubtitle: 'every year, a new chapter',
     pages: [
-      { src: '/photos/album-1.jpg', caption: 'chapter one - you' },
-      { src: '/photos/album-2.jpg', caption: 'then there was us' },
-      { src: '/photos/album-3.jpg', caption: 'my whole heart, one frame' },
-      { src: '/photos/album-4.jpg', caption: 'quietly extraordinary' },
-      { src: '/photos/album-5.png', caption: 'and every day since' },
+      { src: 'photos/album-1.jpg', caption: 'chapter one - you' },
+      { src: 'photos/album-2.jpg', caption: 'then there was us' },
+      { src: 'photos/album-3.jpg', caption: 'my whole heart, one frame' },
+      { src: 'photos/album-4.jpg', caption: 'quietly extraordinary' },
+      { src: 'photos/album-5.png', caption: 'and every day since' },
     ],
   },
 

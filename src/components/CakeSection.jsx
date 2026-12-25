@@ -61,7 +61,7 @@ export default function CakeSection() {
         }}
       >
         <img
-          src="/photos/cake-chocolate-strawberries.jpg"
+          src="photos/cake-chocolate-strawberries.jpg"
           alt="Chocolate strawberry birthday cake"
           draggable={false}
           style={{
